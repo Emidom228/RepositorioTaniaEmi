@@ -66,6 +66,7 @@ Es el programa de la impresora de resina. Ahí se acomodan las piezas sobre la p
 | :---: | :---: |
 | ![Molde Silicon](../../img/Molde_Silicon.jpeg) | ![Molde Arena](../../img/Molde_Arena.jpeg) |
 
+
 ---
 
 ## 5. Conclusiones y Aprendizajes
