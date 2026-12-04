@@ -87,7 +87,7 @@ Al terminar las piezas quedaron listas en distintos grupos: Soporte, brazo, piez
 
 <div style="display: flex; gap: 10px;">
   <div style="flex: 1; text-align: center;">
-    <img src="https://emidom228.github.io/RepositorioTaniaEmi/img/c1.jpg" alt="Descripción 1" width="100%">
+    <img src="https://emidom228.github.io/RepositorioTaniaEmi/img/c1.JPG" alt="Descripción 1" width="100%">
     <p> Imprimiendo... </p>
   </div>
   <div style="flex: 1; text-align: center;">
@@ -113,11 +113,12 @@ Verificamos el funcionamiento de las catapultas, terminando con las catapultas f
     <p> Catapultas finales </p>
   </div>
   <div style="flex: 1; text-align: center;">
-    <img src="https://emidom228.github.io/RepositorioTaniaEmi/img/c5.jpg" alt="Descripción 2" width="100%">
+    <img src="https://emidom228.github.io/RepositorioTaniaEmi/img/c5.jpeg" alt="Descripción 2" width="100%">
     <p> </p>
   </div>
 </div>
 
+[Descarga archivos](../../img/Catapulta.zip)
 
 --- 
 Tania Hernández Cruz 
