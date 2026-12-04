@@ -79,7 +79,6 @@
 ## **Resina**
 
 **Materiales**  
-
 - Resina epóxica
 - Guantes
 - Bata
@@ -91,7 +90,6 @@
 - Colorante
 
 **Procedimiento**  
-
 1. Juntar los 2 moldes realizados previamente y medir su volumen con agua y verterla en un vaso
 2. Pesar el agua y marcar hasta donde llega
 3. Agregamos esa cantidad de resina y el colorante de nuestro gusto7
@@ -128,7 +126,6 @@
 ## **Molde de arena**  
 
 **Materiales**  
-
 - Guantes térmicos
 - Careta de protección 
 - Peto de seguridad
@@ -139,7 +136,6 @@
 - Metal 
 
 **Procedimiento**  
-
 1. Compactar la arena 
 2. Aplastar el molde en la arena, procurando que se marquen todos los detalles
 3. Fundimos el metal en el recipiente de crisol en el horno
@@ -149,7 +145,6 @@
 7. Observamos la pieza final
 
 **Imágenes**  
-
 <div style="display: flex; gap: 10px;">
   <div style="flex: 1; text-align: center;">
     <img src="https://emidom228.github.io/RepositorioTaniaEmi/img/horno.jpg" alt="Descripción 1" width="100%">
