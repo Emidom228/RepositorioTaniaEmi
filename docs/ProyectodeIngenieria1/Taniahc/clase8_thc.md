@@ -79,6 +79,7 @@
 ## **Resina**
 
 **Materiales**  
+
 - Resina epóxica
 - Guantes
 - Bata
@@ -90,6 +91,7 @@
 - Colorante
 
 **Procedimiento**  
+
 1. Juntar los 2 moldes realizados previamente y medir su volumen con agua y verterla en un vaso
 2. Pesar el agua y marcar hasta donde llega
 3. Agregamos esa cantidad de resina y el colorante de nuestro gusto7
