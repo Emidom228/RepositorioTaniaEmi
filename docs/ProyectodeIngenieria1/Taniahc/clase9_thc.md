@@ -5,20 +5,23 @@
 
 ### **Escaneo del busto**  
 **Preparacion**  
+
 - Conectamos el escáner a la computadora.
 - Abrimos el programa (RealityScan / Creality Scan).
 - Creamos un proyecto nuevo para cada uno de los ocho integrantes del equipo.
 
 **Durante el escaneo**  
+
 - Caminamos alrededor de la persona con el escáner en la mano.
-- Mientras lo hacíamos, vigilábamos una luz de color en la pantalla que indica si estamos a buena distancia:
+- Mientras lo hacíamos, vigilábamos una luz de color en la pantalla que indica si estamos a buena distancia:  
+
     - Azul: muy cerca de la persona.
     - Verde: distancia perfecta
     - Amarillo o rojo: estás muy lejos.
 
 <div style="display: flex; gap: 10px;">
   <div style="flex: 1; text-align: center;">
-    <img src="https://emidom228.github.io/RepositorioTaniaEmi/img/escaneo.jpeg" alt="Descripción 1" width="100%">
+    <img src="https://emidom228.github.io/RepositorioTaniaEmi/img/escaneo.jpeg" alt="Descripción 1" width="50%">
     <p> Escaneo final </p>
   </div>
   
