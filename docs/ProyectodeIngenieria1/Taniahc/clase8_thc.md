@@ -1,14 +1,16 @@
-# Molde de silicón
+# Modelado, Silicón y Resina
 > 23 de Octubre al 6 de Noviembre
 
 ## **Modelado**
   
 ### **Proceso**
-**Diseño del contramolde**
+**Diseño del contramolde**  
+
 - Modelado 3D del contramolde por medio de Solidworks
 - Exportacion del modelo en formato *.stl*
 
-**Molde en Resina**
+**Molde en Resina**  
+
 - Pasamos el archivo a Chitubox para revisar el posicionamiento y generar los soportes necesarios
 - Impresión en Resina en la impresora Elegoo SLA
 - Cuidadosamente retiramos la imoresión con ayud de una espátula.
@@ -24,6 +26,7 @@
 ## **Molde de silicón**
 
 **Materiales**  
+
 - Báscula de precisión 
 - Caucho de silicona P48
 - Catalizador
@@ -35,9 +38,10 @@
 - Guantes
 
 !!! note "Nota"
-   Tener el cabello recogido para evitar que se pegue el silicón; además bata para evitar lo mismo con la ropa.
+    Tener el cabello recogido para evitar que se pegue el silicón; además bata para evitar lo mismo con la ropa.
 
-**Proceso**
+**Proceso**  
+
 1. Llenamos el molde de resina con agua, sacamos su peso y marcamos en el vaso hasta donde llego el agua.
 2. Vaciamos el silicon en el vaso, pesando la cantidad o hasta la marca del vaso
 3. Revolvemos el silicon, pesamos y eso es el 70% de nuestra mezcla final.
@@ -74,7 +78,8 @@
 
 ## **Resina**
 
-**Materiales**
+**Materiales**  
+
 - Resina epóxica
 - Guantes
 - Bata
@@ -85,7 +90,8 @@
 - Molde de silicon 
 - Colorante
 
-**Procedimiento**
+**Procedimiento**  
+
 1. Juntar los 2 moldes realizados previamente y medir su volumen con agua y verterla en un vaso
 2. Pesar el agua y marcar hasta donde llega
 3. Agregamos esa cantidad de resina y el colorante de nuestro gusto7
@@ -121,7 +127,8 @@
 
 ## **Molde de arena**  
 
-**Materiales**
+**Materiales**  
+
 - Guantes térmicos
 - Careta de protección 
 - Peto de seguridad
@@ -131,7 +138,8 @@
 - Cajas de moldeo 
 - Metal 
 
-**Procedimiento**
+**Procedimiento**  
+
 1. Compactar la arena 
 2. Aplastar el molde en la arena, procurando que se marquen todos los detalles
 3. Fundimos el metal en el recipiente de crisol en el horno
@@ -140,7 +148,7 @@
 6. Retiramos la pieza con ayuda de las pinzas y lo echamos en un vaso con agua para que se temple
 7. Observamos la pieza final
 
-**Imágenes**
+**Imágenes**  
 
 <div style="display: flex; gap: 10px;">
   <div style="flex: 1; text-align: center;">
