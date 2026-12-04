@@ -59,7 +59,7 @@ Es el programa de la impresora de resina. Ahí se acomodan las piezas sobre la p
 ### Impresión del Contramolde y Vaciado del Silicón
 | Contramoldes Impresos en Resina | Vaciado del Silicón |
 | :---: | :---: |
-| ![Impresion Contramolde](../../img/Impresion_Contramolde.jpeg) | ![Vaciado Silicon](../../img/Vaciado_Silicon.jpeg) |
+| ![Impresion Contramolde](../../img/Impresion_Contramolde.jpeg) | ![Vaciado Silicon](../../img/vs.jpeg) |
 
 ### Molde de Silicón y Fundición en Arena
 | Molde de Silicón (Macho y Hembra) | Molde en Arena |
