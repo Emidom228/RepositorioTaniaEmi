@@ -58,11 +58,5 @@ Durante la evaluación se hicieron tres pruebas:
  
 ## 7. Archivos del Proyecto (SolidWorks)
  
+ [Archivos](../../img/catapulta%20emi.zip)
  
-| Archivo | Descripción |
-| :--- | :--- |
-| [Catapulta.SLDASM](../../archivos/Catapulta.SLDASM) | Ensamble completo de la catapulta. |
-| [cucharon.SLDPRT](../../archivos/cucharon.SLDPRT) | Pieza de la cuchara (brazo de lanzamiento). |
-| [Base.SLDPRT](../../archivos/Base.SLDPRT) | Pieza de la base. |
-| [Seguro.SLDPRT](../../archivos/Seguro.SLDPRT) | Pieza del seguro. |
-| [PiezaplanB.SLDPRT](../../archivos/PiezaplanB.SLDPRT) | Pieza alternativa (Plan B). |
