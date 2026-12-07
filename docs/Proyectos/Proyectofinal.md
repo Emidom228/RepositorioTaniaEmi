@@ -45,7 +45,7 @@ Convertir el carro del Proyecto 1 (ESP32 + driver TB6612, controlado por Bluetoo
 Cámara → proyecto_final.py (laptop) → Bluetooth (COM7) → ESP32 (carro_futbol.ino) → TB6612 → motores
 ```
 
-![Arquitectura](./img_proyecto_2/arquitectura.png){ width=60% } <br>
+![Arquitectura](../img/esquema.png){ width=60% } <br>
 *Diagrama de bloques: la cámara y la decisión están en la laptop; el ESP32 solo ejecuta `M,izq,der` y detiene los motores si pasan 500 ms sin comandos* <br>
 
 **Cómo decide el carro (modo partido automático, nivel 0):**
@@ -58,7 +58,7 @@ Cámara → proyecto_final.py (laptop) → Bluetooth (COM7) → ESP32 (carro_fut
 | Otro ArUco (rival) | Lo esquiva; retrocede si queda muy cerca de frente o si se atasca |
 | La pelota entra a la portería | Se detiene (gol o gol en contra) |
 
-![Diagrama de estados](./img_proyecto_2/estados.png){ width=45% } <br>
+![Diagrama de estados](../img/estados.png){ width=45% } <br>
 *Estados del modo automático: APROXIMAR, RODEAR, ENTRAR, EMPUJAR y BUSCAR* <br>
 
 ---
@@ -95,7 +95,7 @@ Rúbrica (100 pts): funcionamiento por nivel 35 · robustez e integración 15 ·
 | Alimentación | Motores y ESP32 con fuentes separadas y GND común (igual que en el Proyecto 1) |
 | Servo para patear | No se usa: el carro no tiene servo; se quitó la tecla `k` del programa |
 
-![Carro con marcador](./img_proyecto_2/carro_con_aruco.jpg){ width=50% } <br>
+![Carro con marcador](../img/carro_con_aruco.jpeg){ width=50% } <br>
 *Carro con el marcador ID 2 montado, borde superior hacia el frente* <br>
 
 ---
@@ -242,7 +242,7 @@ Las distancias están en píxeles y dependen de la altura y la cámara. Si cambi
 | Tiempo de gol en portería vacía (N3, meta ≤ 60 s) | [COMPLETAR] |
 
 ### Esquemático
-![Esquemático](./img_proyecto_2/esquematico.png){ width=70% } <br>
+![Esquemático](../img/esquematico.png){ width=70% } <br>
 *Diagrama de conexiones del ESP32 con el driver TB6612* <br>
 
 Conexiones del ESP32 al driver TB6612 (STBY 23; motor A: PWMA 13, AIN1 12, AIN2 14; motor B: PWMB 25, BIN1 27, BIN2 26), con alimentación de motores separada y GND común.
@@ -571,7 +571,7 @@ class ControlPulsos:
 
 ## Video de demostración
 
-[*Detección del carro, la pelota y el objetivo funcionando*](./img_proyecto_2/deteccion.mp4) <br>
+[*Detección del carro, la pelota y el objetivo funcionando*](../img/deteccion.mp4) <br>
 **se pierde un poco la conexion pues la pelota es de dos colores y no la detecta bien (era la unica q teniamos para probar el codigo). Funciona mejor con una pelota de un mismo color**
 ---
 
@@ -615,21 +615,27 @@ class ControlPulsos:
 <br>
 
 ## Reflexión individual
-**ANDY** <br>
-Con este proyecto aprendí mucho más de lo que esperaba sobre cómo se arma un carro desde cero. Aprendí a soldar con el cautín y cómo se conectan y trabajan en conjunto todos los componentes: el ESP32, el driver de motores, los motores y la alimentación. Antes veía cada pieza por separado; ahora entiendo cómo se comunican entre sí y por qué cada conexión importa.
-<br>
-Lo que más me dejó claro la importancia de cuidar los detalles fue un error de soldadura. Al soldar los cables de los motores al revés se invirtió la polaridad, y eso hizo que el carro girara hacia el lado contrario y que pareciera que su "frente" estaba al revés. Pasé tiempo pensando que era un problema del programa. Aprendí que un detalle físico puede cambiar todo el comportamiento y que conviene revisar primero lo físico antes de culpar al código. También aprendí que ese tipo de error se puede corregir de varias formas más sencillas que rehacer todo: volver a soldar o invertir el sentido del motor desde la programación.
-<br>
-Entendí también por qué la programación es tan importante: el carro solo obedece, y todo lo que "piensa" (ver la pelota, decidir hacia dónde ir, esquivar al rival) lo decide el programa de la computadora. Ver cómo cada parámetro cambia lo que hace el carro me ayudó a entender cómo funciona un sistema que percibe y actúa.
-<br>
-Este proyecto lo desarrollé con apoyo de Claude, una herramienta de inteligencia artificial. Me ayudó a escribir el código y a resolver las fallas, y yo probé el carro, soldé, calibré y reporté lo que pasaba para ir corrigiendo. Por eso me comprometo a poder explicar con mis propias palabras cómo funciona cada parte, incluida la visión.
-<br>
-Si lo hiciera de nuevo, revisaría el cableado desde el principio, probaría los motores antes de armar todo y guardaría una versión que funcione antes de hacer cambios.
+- **Tania:** En este proyecto aprendí a trabajar en equipo y a entender cómo se construye un carro desde cero, así como la función que cumple cada componente y por qué todos son necesarios. Al inicio del semestre me parecía imposible armar un carro que además compitiera en un torneo de fútbol. Hoy puedo decir que lo logramos, y me siento muy orgullosa del trabajo que hicimos mi equipo y yo.  
+Fue un proyecto retador. Pasamos de un carro que se manejaba con un control a uno que se mueve solo: una cámara ve la cancha, la computadora decide qué hacer y le manda las órdenes al carro. Entender todo ese camino me ayudó a darme cuenta de que cada parte depende de las demás. Si una falla, todo el sistema se ve afectado, aunque el problema no parezca estar donde realmente está.  
+Eso fue justo lo que nos pasó. Hay cosas que cambiaría, porque eran detalles que al inicio dimos por sentados y al final nos costaron mucho tiempo. Pasamos horas discutiendo si el problema estaba en el código cuando en realidad estaba en lo físico. El caso más claro fue el de los motores, que estaban conectados al revés: parecía que el frente del carro estaba invertido, y estuvimos cambiando el programa para arreglarlo, cuando lo correcto era revisar primero las conexiones. Aprendí que lo físico también cuenta y que, antes de tocar el programa, conviene revisar bien el carro.
+Si lo hiciéramos de nuevo, empezaríamos probando lo más básico: que los motores giren hacia donde deben y que las conexiones estén bien, antes de escribir el programa. También probaríamos con la cámara de la competencia lo antes posible y guardaríamos una versión que funcionara antes de cada mejora, para poder regresar a ella si algo salía peor.  
+Me llevo de este proyecto no solo conocimientos, sino también una forma de trabajar: dividir los problemas en partes pequeñas, probar una cosa a la vez, anotar las fallas y escuchar las ideas de todo el equipo. Esa experiencia me deja con más confianza para enfrentar proyectos que al principio parecen demasiado grandes.
+
+- **Emiliano:**Este proyecto fue un reto total para mí y para mi equipo, ya que nunca habíamos trabajado con electrónica, programación o microcontroladores. Desde el principio sabíamos que tendríamos que investigar y poner en práctica el trabajo en equipo. Aunque en algunas clases no entendíamos nada conforme avanzaba el tiempo entendíamos muchas cosas y lográbamos ver cómo todo estaba enlazado.
+
+Personalmente me pareció un reto muy divertido e interesante, principalmente el hecho de conectar un control de Xbox y de Nintendo switch a nuestro carrito me pareció asombroso y sin duda me ayudó a reforzar mi pensamiento de que me encanta esta carrera.
+
+Sin duda no fue sencillo. Durante todo el procesos hubo momentos en donde no entendíamos, estábamos hartos porque se nos juntaban con más proyectos o simplemente ya nos bloqueábamos. En algunos momentos fue muy estresante sobretodo cuando había fallos y no sabíamos cómo detectarlos.
+
+En general fue un proyecto que disfruté muchísimo y que me dejó muchísimo aprendizaje, elegí un buen equipo, me gustó mucho trabajar con mi equipo y una vez que el carrito funcionó sentí mucha satisfacción.
+
+Mucha gracias profe Miranda.
+
 
 ## Resultado Final
 
-![Carro final](./img_proyecto_2/carro_con_aruco.jpeg){ width=60% } <br>
+![Carro final](../img/carro_con_aruco.jpeg){ width=60% } <br>
 *Carro final con el marcador ID 2 montado* <br>
 
-![Detección en pantalla](./img_proyecto_2/pantalla_deteccion.png){ width=70% } <br>
+![Detección en pantalla](../img/pantalla_deteccion.png){ width=70% } <br>
 *Pantalla del programa: carro, pelota, portería y objetivo detectados* <br>
