@@ -58,6 +58,7 @@ Durante la evaluación se hicieron tres pruebas:
  
 ## 7. Archivos del Proyecto (SolidWorks)
  
+ 
 | Archivo | Descripción |
 | :--- | :--- |
 | [Catapulta.SLDASM](../../archivos/Catapulta.SLDASM) | Ensamble completo de la catapulta. |
